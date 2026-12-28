@@ -17,7 +17,7 @@ const resources: Resource[] = [
     description: "车站信号、区间闭塞、联锁系统与铁路信号基础笔记。",
     category: "课程笔记",
     tags: ["专业课", "信号"],
-    href: "https://github.com/T3041",
+    href: "https://github.com/T3041/learning-hub/tree/main/materials/notes/railway-signal",
     featured: true,
   },
   {
@@ -25,7 +25,7 @@ const resources: Resource[] = [
     description: "数学基础、线性回归、支持向量机、神经网络与 CNN 的学习整理。",
     category: "课程笔记",
     tags: ["AI", "机器学习"],
-    href: "https://github.com/T3041/deep-learning",
+    href: "https://github.com/T3041/learning-hub/tree/main/materials/notes/ai",
     featured: true,
   },
   {
@@ -41,21 +41,21 @@ const resources: Resource[] = [
     description: "模电、数电、微机原理、51 单片机与 Proteus 仿真项目索引。",
     category: "实验项目",
     tags: ["51 单片机", "Proteus"],
-    href: "https://github.com/T3041",
+    href: "https://github.com/T3041/learning-hub/tree/main/materials/code/traffic-light",
   },
   {
     title: "体感机械臂",
     description: "机械臂控制、通信协议、舵机控制板和项目思路整理。",
     category: "实验项目",
     tags: ["硬件", "项目"],
-    href: "https://github.com/T3041",
+    href: "https://github.com/T3041/learning-hub/tree/main/materials",
   },
   {
     title: "通信与信号处理",
     description: "通信原理、信号与系统、数字信号处理的复习框架和重点记录。",
     category: "课程笔记",
     tags: ["通信", "DSP"],
-    href: "https://github.com/T3041",
+    href: "https://github.com/T3041/learning-hub/tree/main/materials/notes/communication",
   },
 ];
 
