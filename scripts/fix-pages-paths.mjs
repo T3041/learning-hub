@@ -10,6 +10,7 @@ for (const file of files.filter((name) => name.endsWith(".html"))) {
   const fixed = html
     .replaceAll('href="/assets/', 'href="./assets/')
     .replaceAll('src="/assets/', 'src="./assets/')
+    .replaceAll('import("/assets/', 'import("./assets/')
     .replaceAll('href="/favicon.svg"', 'href="./favicon.svg"');
   await writeFile(path, fixed);
 }
